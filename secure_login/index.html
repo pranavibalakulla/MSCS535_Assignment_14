@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self';">
+    <title>Secure Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+    <div class="card">
+        <div class="logo"><span>&#x1F512;</span></div>
+        <h1>Secure Login</h1>
+        <p class="subtitle">Enter your credentials to continue</p>
+
+        <div id="errorMsg"   class="alert error"   hidden></div>
+        <div id="successMsg" class="alert success" hidden></div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   autocomplete="email" maxlength="255" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   autocomplete="current-password"
+                   minlength="8" maxlength="128" required>
+        </div>
+
+        <button id="loginBtn" onclick="handleLogin()">&#x1F510; Log In</button>
+
+        <div class="link-row">
+            Don't have an account? <a href="register.html">Register</a>
+        </div>
+    </div>
+</main>
+<script src="login_script.js"></script>
+</body>
+</html>
